@@ -21,6 +21,8 @@ Traditional systems store records but not proof. Blockchain adds proof, but in a
 - **Privacy is structural.** Data stays in the environment it belongs to. Only proof crosses the boundary.
 - **Recording costs nothing at the ledger layer.** A vote, a volunteer hour, or a micro-transaction can all be captured without fees compounding against the value itself.
 
+See how Metistry compares to a plain database, a vector database, and blockchain: [dev.metistry.org/compare](https://dev.metistry.org/compare).
+
 ## Proof of Change
 
 Proof of Work burns energy. Proof of Stake locks capital. Proof of Change proves that real-world evidence converged to establish a claim, and records how. At its core is the Nexus Seal, a patent-pending artifact that binds a state change to the evidence establishing its validity. Not a hash. A hash shows content was not altered but says nothing about whether it is true. The Nexus Seal shows the required evidence actually converged.
