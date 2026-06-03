@@ -8,9 +8,9 @@ This organization is the open home of Metistry: the specification, the developer
 
 ## Start here
 
-- The project and its docs: [Metistry-Dev/metistry](https://github.com/Metistry-Dev/metistry)
 - The full story, for any audience: [metistry.org](https://metistry.org)
 - Build on it and get an API key: [dev.metistry.org](https://dev.metistry.org)
+- The project and its docs: [Metistry-Dev/metistry](https://github.com/Metistry-Dev/metistry)
 
 ## What makes it different
 
